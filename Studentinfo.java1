@@ -1,0 +1,76 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
+ */
+package avila;
+import java.util.Scanner;
+/**
+ * 
+ * 
+ */
+class Studentinfo {
+
+    //attributes of a student
+    private String name; 
+    private int age;
+    private double grade;
+    
+    //constructor
+   public Studentinfo(String name, int age, double grade) {
+   
+      this.name = name;
+      this.age = age;
+      this.grade = grade;
+   }
+  
+        public String getName(){
+            return name;
+        }
+        public void setName(String name){
+            this.name = name;
+        }
+        public int getAge(){
+            return age;
+           
+        }
+        public void setAge (int age){
+            this.age=age;
+        }
+        public double getGrade(){
+            return grade;
+           
+        }
+        public void setGrade (double grade){
+            this.grade=grade;
+        }
+        
+        public void displayInfo(){
+      System.out.println("Student Name:" + name);
+      System.out.println("age:" + age);
+      System.out.println("grade:" + grade);
+        }
+}
+class vehicle{
+   private String brand;
+   private String model;
+   private double speed;
+
+    public Vehicle (String brand, String model, double speed) {
+        this.brand = brand;
+        this.model = model;
+        this.speed = model;
+        
+                }
+public void accelerate (double increment){
+    speed += increment;
+    System.out.println(model + "accelerated by" + increment + "km/h");
+}
+    public void displaystatus(){
+        System.out.println("Brand:" + brand);
+        System.out.println("model:" + model);
+        System.out.println("Current speed:");
+    }
+            
+}
+
+
